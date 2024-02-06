@@ -53,6 +53,40 @@ issue tracker ID를 적음
 ```
 
 
+# Git Flow 브랜치 전략
+Vincent Driessen의 [Git Flow 브랜치 전략](https://nvie.com/posts/a-successful-git-branching-model/)을 따름
+
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Ftdola%2FbtrYqNitJHe%2FwicitrcFUIUszCJbIzoD71%2Fimg.png) 출처 - [코딩애플](https://codingapple.com/)
 
 
+- main : 배포 시 이용
 
+- develop : 개발하는 브랜치
+
+- Feature : 신기능을 개발하는 브랜치 
+```
+naming 컨벤션 : main, develop, release-*, or hotfix-* 을 제외한 모든 것
+
+신기능 개발 후 develop 브랜치로 merge
+```
+
+- Release : 배포 전 준비하는 브랜치
+```
+naming 컨벤션 : release-*
+
+현재 production release에 따라 배포 될 버전을 적어줌 ex) "release-1.2" 
+
+문제가 있다면 따로 브랜치를 생성하여 해결함
+
+문제가 없다면 main과 develop 브랜치로 merge
+```
+
+- Hotfix : 운영 중 버그가 생겼을 때 생성하는 브랜치
+```
+naming 컨벤션 : hotfix-*
+
+현재 production release에 따라 재배포 될 버전을 적어줌 "hotfix-1.2.1"
+
+문제가 없다면 main과 develop 브랜치로 merge
+
+```
