@@ -1,5 +1,5 @@
 # 커밋 컨벤션 
-Udacity Git Commit Message Style(https://udacity.github.io/git-styleguide/) 을 따름
+[Udacity Git Commit Message Style](https://udacity.github.io/git-styleguide/) 을 따름
 
 - 구조   
 ```
