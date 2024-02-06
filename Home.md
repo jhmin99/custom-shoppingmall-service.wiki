@@ -56,7 +56,7 @@ issue tracker ID를 적음
 # Git Flow 브랜치 전략
 Vincent Driessen의 [Git Flow 브랜치 전략](https://nvie.com/posts/a-successful-git-branching-model/)을 따름
 
-![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Ftdola%2FbtrYqNitJHe%2FwicitrcFUIUszCJbIzoD71%2Fimg.png) 출처 - [코딩애플](https://codingapple.com/)
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Ftdola%2FbtrYqNitJHe%2FwicitrcFUIUszCJbIzoD71%2Fimg.png) 사진 출처 - [코딩애플](https://codingapple.com/)
 
 
 - main : 배포 시 이용
