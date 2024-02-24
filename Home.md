@@ -241,5 +241,15 @@ naming 컨벤션 : hotfix-*
 ![shoppingmall (13)](https://github.com/jhmin99/shoppingmall/assets/158474415/097d36cd-2535-47a7-92bd-e296fe9549ea) 
 erd 초안
 
+### 생각해보기
+
+- (회원 / 장바구니) 과 (회원 / 찜) 일대일 연관관계 주인 설정
+```
+현재 : 연관관계 주인 - 장바구니, 찜
+
+회원이 연관관계 주인이 된다면, 회원 테이블만 조회해도 장바구니, 찜 확인 가능
+
+``` 
+
 [erd-cloud](https://www.erdcloud.com/d/uj7b3fD4CztW6xcnw)
 
