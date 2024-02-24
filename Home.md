@@ -237,7 +237,7 @@ naming 컨벤션 : hotfix-*
 
 # ERD 설계
 
-![shoppingmall (14)](https://github.com/jhmin99/shoppingmall/assets/158474415/3d4d9edb-f485-44fc-a3e8-ffd0dc957829)
+![shoppingmall (15)](https://github.com/jhmin99/shoppingmall/assets/158474415/eb44a8aa-2de9-4b51-acb6-b279d14af3f4)
 
 erd 초안
 
@@ -245,9 +245,9 @@ erd 초안
 
 - (회원 / 장바구니) 과 (회원 / 찜) 일대일 연관관계 주인 설정
 ```
-현재 : 연관관계 주인 - 장바구니, 찜
+현재 : 연관관계 주인 - 회원
 
-회원이 연관관계 주인이 된다면, 회원 테이블만 조회해도 장바구니, 찜 확인 가능
+직접 연관관계 주인 바꿔서 해보면서 장/단점 비교해보기
 
 ``` 
 
