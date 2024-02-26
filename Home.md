@@ -242,7 +242,5 @@ naming 컨벤션 : hotfix-*
 erd 초안
 
 
-``` 
-
 [erd-cloud](https://www.erdcloud.com/d/uj7b3fD4CztW6xcnw)
 
