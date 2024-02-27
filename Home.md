@@ -237,7 +237,8 @@ naming 컨벤션 : hotfix-*
 
 # ERD 설계
 
-![shoppingmall (21)](https://github.com/jhmin99/shoppingmall/assets/158474415/b11ee644-3a00-434e-a41a-499f7fad01b4)
+![shoppingmall (22)](https://github.com/jhmin99/shoppingmall/assets/158474415/19c3545b-cf90-4f8c-b663-246a05d626e5)
+
 
 erd 초안
 
