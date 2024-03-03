@@ -20,7 +20,7 @@
 
 ## 아키텍쳐 설계
 
-## [ERD 설계](https://github.com/jhmin99/shoppingmall/wiki#erd-%EC%84%A4%EA%B3%84) 
+## [ERD 설계](https://github.com/jhmin99/shoppingmall/wiki/Project-Inforamtion#erd-%EC%84%A4%EA%B3%84) 
 
 ## 문제 발생과 해결 과정
 
