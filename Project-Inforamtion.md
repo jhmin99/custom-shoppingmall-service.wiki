@@ -140,7 +140,7 @@ naming 컨벤션 : hotfix-*
 
 분석 : 
 
-- client-server로 분리하여 웹이든 앱이든 상관없이 RESTful api를 통해 데이터를 주고 받음으로써 요구사항을 만족한다
+- client와 server를 분리하여 웹이든 앱이든 상관없이 RESTful api를 통해 데이터를 주고 받음으로써 요구사항을 만족한다
 ```
 - Scalability
 ```
