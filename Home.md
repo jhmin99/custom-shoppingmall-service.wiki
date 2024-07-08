@@ -12,7 +12,7 @@
 |---|-----|---|
 |- 코드 작성 <br> - 단위 테스트 <br> - 기능 테스트 <br> - 코드, API 문서화 <br> - CI 구축|- 기능 테스트 <br> - 부하 테스트 <br> - 보안 테스트 <br> - 로깅 및 모니터링 <br> - 배포 준비|- CD 구축 <br> - 성능 모니터링 <br> - 로깅 및 모니터링 <br> - 업데이트 및 유지보수|
 
-## [요구사항](https://github.com/jhmin99/shoppingmall/wiki/Project-Inforamtion#%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+## [요구사항](https://github.com/jhmin99/shoppingmall/wiki/Project-Information#%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 
 ## [요구사항 분석 및 구체화](https://github.com/jhmin99/shoppingmall/wiki/Project-Information#%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D-%EB%B0%8F-%EA%B5%AC%EC%B2%B4%ED%99%94)
 
